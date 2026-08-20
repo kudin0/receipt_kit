@@ -1,0 +1,33 @@
+name: receipt_kit
+description: Flutter widgets that render a POS ticket as on-screen thermal paper. Preview 58mm/80mm receipts before print.
+version: 1.0.0
+homepage: https://github.com/kudin0/receipt_kit
+repository: https://github.com/kudin0/receipt_kit
+issue_tracker: https://github.com/kudin0/receipt_kit/issues
+topics:
+  - flutter
+  - pos
+  - receipt
+  - widget
+
+environment:
+  sdk: ^3.12.2
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  fonts:
+    - family: JetBrainsMono
+      fonts:
+        - asset: fonts/JetBrainsMono-Regular.ttf
+        - asset: fonts/JetBrainsMono-Bold.ttf
+          weight: 700
